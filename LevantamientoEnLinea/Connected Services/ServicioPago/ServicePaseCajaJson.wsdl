@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/">
+      <s:element name="getPaseDiversoJSON">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="json" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getPaseDiversoJSONResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="getPaseDiversoJSONResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPaseCajaAgrupador">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="datos" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rfc" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetPaseCajaAgrupadorResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetPaseCajaAgrupadorResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLineaCap">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="datos" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLineaCapResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLineaCapResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getEstatusPase">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pase" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getEstatusPaseResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="getEstatusPaseResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidaPase">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="pase" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="declaracion" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidaPaseResponse">
+        <s:complexType />
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="getPaseDiversoJSONSoapIn">
+    <wsdl:part name="parameters" element="tns:getPaseDiversoJSON" />
+  </wsdl:message>
+  <wsdl:message name="getPaseDiversoJSONSoapOut">
+    <wsdl:part name="parameters" element="tns:getPaseDiversoJSONResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorSoapIn">
+    <wsdl:part name="parameters" element="tns:GetPaseCajaAgrupador" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorSoapOut">
+    <wsdl:part name="parameters" element="tns:GetPaseCajaAgrupadorResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLineaCap" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLineaCapResponse" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseSoapIn">
+    <wsdl:part name="parameters" element="tns:getEstatusPase" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseSoapOut">
+    <wsdl:part name="parameters" element="tns:getEstatusPaseResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidaPase" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidaPaseResponse" />
+  </wsdl:message>
+  <wsdl:message name="getPaseDiversoJSONHttpGetIn">
+    <wsdl:part name="json" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="getPaseDiversoJSONHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorHttpGetIn">
+    <wsdl:part name="datos" type="s:string" />
+    <wsdl:part name="nombre" type="s:string" />
+    <wsdl:part name="rfc" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapHttpGetIn">
+    <wsdl:part name="datos" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseHttpGetIn">
+    <wsdl:part name="pase" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseHttpGetIn">
+    <wsdl:part name="pase" type="s:string" />
+    <wsdl:part name="declaracion" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseHttpGetOut" />
+  <wsdl:message name="getPaseDiversoJSONHttpPostIn">
+    <wsdl:part name="json" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="getPaseDiversoJSONHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorHttpPostIn">
+    <wsdl:part name="datos" type="s:string" />
+    <wsdl:part name="nombre" type="s:string" />
+    <wsdl:part name="rfc" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetPaseCajaAgrupadorHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapHttpPostIn">
+    <wsdl:part name="datos" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLineaCapHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseHttpPostIn">
+    <wsdl:part name="pase" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="getEstatusPaseHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseHttpPostIn">
+    <wsdl:part name="pase" type="s:string" />
+    <wsdl:part name="declaracion" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidaPaseHttpPostOut" />
+  <wsdl:portType name="ServicePaseCajaSoap">
+    <wsdl:operation name="getPaseDiversoJSON">
+      <wsdl:input message="tns:getPaseDiversoJSONSoapIn" />
+      <wsdl:output message="tns:getPaseDiversoJSONSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <wsdl:input message="tns:GetPaseCajaAgrupadorSoapIn" />
+      <wsdl:output message="tns:GetPaseCajaAgrupadorSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <wsdl:input message="tns:GetLineaCapSoapIn" />
+      <wsdl:output message="tns:GetLineaCapSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <wsdl:input message="tns:getEstatusPaseSoapIn" />
+      <wsdl:output message="tns:getEstatusPaseSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <wsdl:input message="tns:ValidaPaseSoapIn" />
+      <wsdl:output message="tns:ValidaPaseSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="ServicePaseCajaHttpGet">
+    <wsdl:operation name="getPaseDiversoJSON">
+      <wsdl:input message="tns:getPaseDiversoJSONHttpGetIn" />
+      <wsdl:output message="tns:getPaseDiversoJSONHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <wsdl:input message="tns:GetPaseCajaAgrupadorHttpGetIn" />
+      <wsdl:output message="tns:GetPaseCajaAgrupadorHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <wsdl:input message="tns:GetLineaCapHttpGetIn" />
+      <wsdl:output message="tns:GetLineaCapHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <wsdl:input message="tns:getEstatusPaseHttpGetIn" />
+      <wsdl:output message="tns:getEstatusPaseHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <wsdl:input message="tns:ValidaPaseHttpGetIn" />
+      <wsdl:output message="tns:ValidaPaseHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="ServicePaseCajaHttpPost">
+    <wsdl:operation name="getPaseDiversoJSON">
+      <wsdl:input message="tns:getPaseDiversoJSONHttpPostIn" />
+      <wsdl:output message="tns:getPaseDiversoJSONHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <wsdl:input message="tns:GetPaseCajaAgrupadorHttpPostIn" />
+      <wsdl:output message="tns:GetPaseCajaAgrupadorHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <wsdl:input message="tns:GetLineaCapHttpPostIn" />
+      <wsdl:output message="tns:GetLineaCapHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <wsdl:input message="tns:getEstatusPaseHttpPostIn" />
+      <wsdl:output message="tns:getEstatusPaseHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <wsdl:input message="tns:ValidaPaseHttpPostIn" />
+      <wsdl:output message="tns:ValidaPaseHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ServicePaseCajaSoap" type="tns:ServicePaseCajaSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="getPaseDiversoJSON">
+      <soap:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/getPaseDiversoJSON" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <soap:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/GetPaseCajaAgrupador" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <soap:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/GetLineaCap" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <soap:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/getEstatusPase" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <soap:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/ValidaPase" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServicePaseCajaSoap12" type="tns:ServicePaseCajaSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="getPaseDiversoJSON">
+      <soap12:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/getPaseDiversoJSON" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <soap12:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/GetPaseCajaAgrupador" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <soap12:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/GetLineaCap" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <soap12:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/getEstatusPase" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <soap12:operation soapAction="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/ValidaPase" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServicePaseCajaHttpGet" type="tns:ServicePaseCajaHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="getPaseDiversoJSON">
+      <http:operation location="/getPaseDiversoJSON" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <http:operation location="/GetPaseCajaAgrupador" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <http:operation location="/GetLineaCap" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <http:operation location="/getEstatusPase" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <http:operation location="/ValidaPase" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output />
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServicePaseCajaHttpPost" type="tns:ServicePaseCajaHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="getPaseDiversoJSON">
+      <http:operation location="/getPaseDiversoJSON" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaseCajaAgrupador">
+      <http:operation location="/GetPaseCajaAgrupador" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLineaCap">
+      <http:operation location="/GetLineaCap" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEstatusPase">
+      <http:operation location="/getEstatusPase" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaPase">
+      <http:operation location="/ValidaPase" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output />
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ServicePaseCaja">
+    <wsdl:port name="ServicePaseCajaSoap" binding="tns:ServicePaseCajaSoap">
+      <soap:address location="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServicePaseCajaSoap12" binding="tns:ServicePaseCajaSoap12">
+      <soap12:address location="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServicePaseCajaHttpGet" binding="tns:ServicePaseCajaHttpGet">
+      <http:address location="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServicePaseCajaHttpPost" binding="tns:ServicePaseCajaHttpPost">
+      <http:address location="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 14.5" name="WFTramites">
+  <DataContextMoniker Name="/WFTramitesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="b4913ac2-5525-4e96-b98b-688e55902161" isExpanded="false" absoluteBounds="6.375, 1.75, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/Tramite" />
+      <nestedChildShapes>
+        <elementListCompartment Id="46b0838e-5b14-44b0-a401-e054835f54f0" absoluteBounds="6.39, 2.21, 1.9700000000000002, 12.556681315104166" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4a95f656-6f6d-40dc-9f1b-b31395465982" isExpanded="false" absoluteBounds="1.25, 1.75, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SIS_TRACAT_ABSTENCIONES" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bb11a207-fcbe-4538-862e-c51c4d3f038b" absoluteBounds="1.2650000000000001, 2.21, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c427ed89-a966-46c1-93eb-5fe2b7380dd7" isExpanded="false" absoluteBounds="5.875, 3.25, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/PAGOSENLINEA" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a6bfcba6-33a5-403d-a64e-7e88984c6be2" absoluteBounds="5.8900000000000006, 3.7100000000000009, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1cea516b-f538-46c5-91bf-3841ee7bd5b7" isExpanded="false" absoluteBounds="3.875, 1.75, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SIS_TRACAT_LTC_MOVIMIENTOS" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e1cb8b8d-6466-48a5-960b-b007d36488d4" absoluteBounds="3.8899999999999997, 2.21, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6562ea98-b2ec-4db3-8017-ae7c13a2a397" isExpanded="false" absoluteBounds="6.25, 13.75, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SIS_TRACAT_LEVANTAMIENTOS" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e205a1aa-8ec6-469b-bc99-cee682a96158" absoluteBounds="6.265, 14.21, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dc0c5d4c-442e-481e-91b9-584e6dbb10b2" isExpanded="false" absoluteBounds="4.625, 2.5, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SeguimientoTramite" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3c38837d-483a-4fb5-a190-14389db17299" absoluteBounds="4.6400000000000006, 2.96, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5f7e07ac-9e57-4934-b6d5-6a75e7bdae38" isExpanded="false" absoluteBounds="3.5, 3.25, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/FICHATEMPLEVANTAMIENTO" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5f15c017-ecf8-4bb5-a6df-efa62f0ec9cf" absoluteBounds="3.5150000000000006, 3.71, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5ddb37c3-a2b1-4312-a0ed-5fcac81159b1" isExpanded="false" absoluteBounds="1.25, 3.25, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/HISTORIAL_CLG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ba732bf1-de3a-4911-a25b-6fd59170c9d3" absoluteBounds="1.2649999999999997, 3.71, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bd24d8ad-7bfb-4f4f-825b-6d97f1950d6a" isExpanded="false" absoluteBounds="4, 11.5, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/PAGOSLEVANTAMIENTOS" />
+      <nestedChildShapes>
+        <elementListCompartment Id="823b92ca-7774-4e4d-8fb0-95f03d838c2e" absoluteBounds="4.015, 11.96, 1.9700000000000002, 4.4800211588541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4aaa1303-f303-429f-a4e9-9ca2f879b8a8" isExpanded="false" absoluteBounds="1.25, 2.5, 3, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SIS_TRACAT_SOLICITUD_LEVANTAMIENTO" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d30aa6ad-5e62-4fc9-a019-92430eac3e9d" absoluteBounds="1.265, 2.96, 2.9699999999999998, 15.8258056640625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e619a3bf-4ced-4c83-b5a5-9a4ed0301c4c" isExpanded="false" absoluteBounds="1.25, 4, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/TRAMITADORES" />
+      <nestedChildShapes>
+        <elementListCompartment Id="237fe5e4-ddd3-46be-9936-dfa51bf769a8" absoluteBounds="1.2649999999999997, 4.46, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bf2cbb91-815d-4c72-ac5b-03293935d2f2" isExpanded="false" absoluteBounds="3.5, 4, 2, 0.45">
+      <DataClassMoniker Name="/WFTramitesDataContext/SOLICITUDES_EXPEDIENTE" />
+      <nestedChildShapes>
+        <elementListCompartment Id="019c7782-b36e-49b0-9349-b2549df6a816" absoluteBounds="3.5149999999999997, 4.46, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

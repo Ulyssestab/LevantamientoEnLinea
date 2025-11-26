@@ -1,0 +1,1205 @@
+/*param ellipse calendario*/
+/*div principal del datepicker*/
+.ui-datepicker {
+    width: auto !important;
+}
+
+    /*La cabecera*/
+    .ui-datepicker .ui-datepicker-header {
+        font-size: 20px !important;
+        background: #FFFFFF;
+        color: black ;
+    }
+
+
+    /*Para items con los días del mes por defecto */
+    .ui-datepicker .ui-state-default {
+        height: 60px ;
+        background: #FFFFFF ;
+    }
+
+    /*Para el item del día del mes seleccionado */
+    .ui-datepicker .ui-state-active {
+        background: orange ;
+        color: #FFFFFF;
+    }
+
+    .ui-datepicker td {
+        border: 0 !important;
+        padding: 1px !important;
+        width: 10% !important;
+    }
+
+        .ui-datepicker td span, .ui-datepicker td a {
+            display: block !important;
+            padding: 25% !important;
+            text-align: center !important;
+            text-decoration: none !important;
+        }
+
+.event a {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+}
+
+.eventSC a {
+    background-color: #D3D8DF !important;
+    color: #000000 !important;
+}
+
+.eventPD a {
+    background-color: #00AEA9 !important;
+    color: #000000 !important;
+}
+/*termina estilo de calendario*/
+/*login*/
+h1 .titulo-seccion {
+    font-family: "Metropolis";
+    font-size: 50px;
+    font-weight: 900;
+    color: #042940 !important;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+p.subtitulo-bienvenida {
+    font-family: "Metropolis";
+    font-weight: 300;
+    font-size: 18px;
+    color: #4f4f4f;
+}
+
+#login-citas {
+    margin: 4% 0 7%;
+}
+
+.citas-left {
+    padding-left: 56px;
+    padding-right: 56px;
+}
+
+.form-citas {
+    margin: 4% 0;
+}
+
+label.form-elements {
+    font-family: "Poppins";
+    font-size: 18px;
+    font-weight: 300;
+    color: #000;
+}
+
+input.form-input-element {
+    height: 53px;
+    border: 1px solid #c4c4c4;
+    border-radius: 5px;
+}
+
+.btn-form {
+    display: block;
+    margin: auto;
+    width: 95%;
+    height: 45px;
+    padding: 8px 12px;
+    border-radius: 50px;
+    font-size: 18px;
+    margin-top: 32px;
+    line-height: 135%rem;
+    border: 0px;
+    text-align: center;
+    background: #042940;
+    color: #fff;
+    transition: all ease-in-out 0.2s;
+    justify-self: center;
+    align-self: center;
+    font-family: "Metropolis" !important;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+#login-citas .form-citas button.btn-form:hover {
+    background: #005e81;
+}
+
+.logo-ags {
+    margin: 28px 0 25px;
+}
+
+.recuperar,
+.registro {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-family: "Metropolis";
+    font-size: 14px;
+    color: #000;
+}
+
+a.login-link {
+    color: #000;
+    font-weight: 700;
+}
+
+    a.login-link:hover {
+        text-decoration: underline;
+        color: #000;
+    }
+
+p.correo-soporte {
+    font-family: "Metropolis";
+    color: #4f4f4f;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+p.registro-desc {
+    margin-bottom: 0;
+}
+
+a.login-link {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.img-lft{
+    height: 650px;
+    overflow: hidden;
+    border-radius: 45px;
+}
+
+img.img-login {
+    height: 100%;
+    min-width: auto;
+}
+
+/*registro*/
+#registro-citas-web {
+    padding: 80px 73px;
+    border-radius: 10px;
+    box-shadow: 0px 4.44444px 22.2222px rgb(0 0 0 / 10%);
+}
+
+.form-group.form-group-registro {
+    margin-bottom: 40px;
+}
+
+.form-group-registro {
+    margin-top: 30px;
+}
+
+.titulo-registro {
+    font-family: "Metropolis";
+    font-size: 42px;
+    font-weight: 900;
+    color: #333333 !important;
+    line-height: 1.15;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+label.form-elements-registro {
+    font-family: "Poppins";
+    font-size: 18px;
+    font-weight: 700;
+}
+
+input.form-input-registro,
+select.form-input-registro {
+    border: 1px solid;
+    border-color: #042940;
+    border-radius: 50rem;
+    height: 35px;
+    width: 100%;
+    padding: 4px 15px;
+    font-size: 14px;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.field-icon {
+    float: right;
+    margin-left: -25px;
+    margin-top: -25px;
+    margin-right: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+hr.registro-separador {
+    border: 1px solid #000;
+}
+
+.login-click-cancelar {
+    font-size: 18px;
+    font-family: "Poppins";
+    padding: 10px 25px;
+}
+
+    .login-click-cancelar:hover {
+        text-decoration: underline;
+    }
+
+a.btn-form.btn-form-siguiente {
+    width: 250px;
+    display: inline-block;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+    a.btn-form.btn-form-siguiente:hover {
+        background: #005e81;
+        color: #fff;
+    }
+
+a.btn-form.btn-form-siguientefocus {
+    box-shadow: 0 0 0 0.2rem rgba(39, 138, 199, 0.25);
+}
+
+/*registro upload img*/
+.imgUp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bottom-placement {
+    margin-top: 140px;
+}
+
+.imagePreview {
+    width: 147px;
+    height: 147px;
+    border-radius: 1000px;
+    background-position: center center;
+    background: url(http://cliquecities.com/assets/no-image-e3699ae23f866f6cbdf8ba2443ee5c4e.jpg);
+    background-color: #fff;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: inline-block;
+}
+
+label.btn-form.btn-upload {
+    margin-top: 20px;
+    width: 203px;
+    display: block;
+    cursor: pointer;
+}
+
+    label.btn-form.btn-upload:hover {
+        background: #005e81;
+    }
+
+/*index navbar*/
+/*nav.navbar {*/
+/* background: none;
+  font-family: "Metropolis";
+  font-size: 15px;
+  font-weight: 900;
+  text-transform: uppercase;*/
+/*color: #042940;
+  margin-top: 20px;
+}*/
+
+/*.navbar-inverse .navbar-brand {
+  color: #042940 !important;
+}
+
+nav.navbar-inverse {
+  border-color: #c4c4c4;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  color: #042940 !important;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover {
+  color: #0093c9 !important;
+}
+
+ul.nav.nav-navbar.navbar-right {
+  margin-right: 0;
+}
+
+li.nav-item {
+  margin-right: 20px;
+  justify-content: center;
+}
+
+.userCitas-wrapper {
+  display: inline-block;
+  box-shadow: 0px 4.44444px 22.2222px rgb(0 0 0 / 10%);
+  height: 25px;
+  width: 25px;
+  border-radius: 50rem;
+  margin: 0 10px 2px;
+}
+
+img.userImg {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 50rem;
+}
+
+a.dropdown-toggle.nav-link {
+  display: inline-table;
+  margin-bottom: 5px;
+}
+
+span.nav-link {
+  display: table-cell;
+  text-align: center;
+  padding-top: 0;
+}
+
+.navbar-inverse .navbar-collapse,
+.navbar-inverse .navbar-form {
+  border-top: none;
+}
+
+button.navbar-toggle {
+  background-color: #042940;
+}*/
+
+/*contenido index*/
+h1.titulo-seccion-2 {
+    font-family: "Metropolis";
+    font-size: 36px;
+    font-weight: 900;
+    color: #000 !important;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+p.subtitulo-citas-index {
+    font-family: "Metropolis";
+    font-size: 24px;
+    font-weight: 700;
+    color: #000 !important;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+}
+
+/*swipper*/
+.swiper-wrapper {
+    height: 96% !important;
+}
+
+.swiper-slide {
+    position: relative;
+    max-width: 280px;
+    min-width: 264.65px;
+    height: 100% !important;
+    padding: 30px 18px;
+    margin-left: 10px;
+    border-radius: 9px;
+    box-shadow: 0px 3.69885px 18.4942px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    font-family: "Metropolis";
+    align-items: center;
+}
+
+#proximas-citas .swiper-container .swiper-pagination{
+    top:98% !important;
+}
+
+h2.titulo-cita {
+    font-family: "Metropolis";
+    font-size: 17px;
+    font-weight: 700;
+    color: #4f4f4f !important;
+    margin-top: 0;
+}
+
+.links-cita {
+    position: absolute;
+    width: 254px;
+    bottom: 0;
+    margin-bottom: 30px;
+}
+
+a.link-requisitos {
+    color: #000;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+    a.link-requisitos:hover {
+        color: #0093c9;
+        text-decoration: underline;
+    }
+
+button.btn-form.btn-form-descarga {
+    margin: 12px 0;
+    height: 32px;
+    font-size: 12px;
+    letter-spacing: 10%;
+    cursor: pointer;
+}
+
+    button.btn-form.btn-form-descarga:hover {
+        background: #005e81;
+    }
+
+a.link-cancelar-cita {
+    color: #000;
+}
+
+    a.link-cancelar-cita:hover {
+        color: #0093c9;
+        text-decoration: underline;
+    }
+
+a.btn-form.btn-nuevaCita {
+    font-family: "Metropolis";
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 5%;
+    padding: 13px 10px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #fff;
+}
+
+    a.btn-form.btn-nuevaCita:hover {
+        background: #005e81;
+        color: #fff;
+    }
+
+/*tramites mas buscados*/
+.tramitesMas-wrapper {
+    padding: 32px 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 3.69885px 18.4942px rgba(0, 0, 0, 0.15);
+}
+
+ul.tramitesMas-list {
+    color: #042940;
+    margin-left: 25px !important;
+}
+
+li.tramitesMas-item {
+    list-style: disc !important;
+    margin-bottom: 10px;
+}
+
+a.tramitesMas-link {
+    color: #042940;
+    font-family: "Metropolis";
+    font-size: 15px;
+    font-weight: 500;
+}
+
+    a.tramitesMas-link:hover {
+        color: #0093c9;
+        font-family: "Metropolis";
+        font-size: 15px;
+        font-weight: 500;
+        text-decoration: underline;
+    }
+
+/*tramites del mes*/
+#tramites-mes {
+    margin-top: 5%;
+}
+
+.tramites-mes-wrapper {
+    margin: 3% 0 5%;
+}
+
+.tramites-mes-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+}
+
+a.tramite-mes-box {
+    padding: 10px;
+}
+
+.solido-color {
+    background: #f4b223;
+    border-radius: 10px;
+    height: 100px;
+    align-items: center;
+    width: 220px;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+
+    .solido-color:hover {
+        background: #ee9510;
+    }
+
+.linea-color {
+    background: #fff;
+    border: 1px solid #f4b223;
+    border-radius: 10px;
+    height: 100px;
+    align-items: center;
+    width: 220px;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+
+    .linea-color:hover {
+        background: rgb(255, 248, 231);
+    }
+
+p.tramite-mes-desc1 {
+    font-family: "Metropolis";
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    letter-spacing: 5%;
+    color: #fff;
+    text-align: center;
+}
+
+p.tramite-mes-desc2 {
+    font-family: "Metropolis";
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    letter-spacing: 5%;
+    color: #f4b223;
+    text-align: center;
+}
+
+#avisos {
+    margin-bottom: 5%;
+}
+
+/*nueva cita*/
+h1.seccion-title {
+    font-family: "Metropolis";
+    font-weight: 900;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #042940 !important;
+    margin-bottom: 0;
+}
+
+p.subtitulo-nuevaCita {
+    font-family: "Metropolis";
+    font-weight: 400;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #042940 !important;
+    margin-bottom: 0;
+}
+
+#form-nuevaCita .form-group.form-group-registro {
+    margin-bottom: 15px;
+}
+
+#form-nuevaCita .buttons-registro button.btn-form.btn-form-siguiente {
+    margin-top: 20px;
+}
+
+p.mini-nuevaCita {
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #01ded7;
+    margin-bottom: 0;
+}
+
+h1.tramiteCita-title {
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+    color: #042940 !important;
+    margin-top: 0;
+}
+
+.docs-tramiteCita p.doc-obtenido {
+    font-family: "Metropolis";
+    font-weight: 800;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 5%;
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.modalidad p.titulo-modalidad {
+    display: inline;
+    font-family: "Metropolis";
+    font-weight: 800;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 5%;
+    color: #000;
+    margin-top: 0;
+}
+
+.modalidad p.doc-modalidad {
+    display: inline;
+    font-family: "Metropolis";
+    font-weight: 800;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 5%;
+    color: #fd9147;
+    margin-top: 0;
+}
+
+/*panels accordion*/
+.panel-group {
+    margin-top: 5%;
+}
+
+.panel-default > .panel-heading {
+    background-color: #042940 !important;
+    color: #fff !important;
+    border-radius: 0;
+    border-color: #042940;
+}
+
+h2.panel-title {
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff !important;
+    text-transform: uppercase;
+}
+
+.panel-heaing {
+    padding: 15px !important;
+    cursor: pointer;
+}
+/* CSS Method for adding Font Awesome Chevron Icons */
+.accordion-toggle:after {
+    /* symbol for "opening" panels */
+    font-family: "FontAwesome";
+    content: "\f068";
+    float: right;
+    color: inherit;
+}
+
+.panel-heading.collapsed .accordion-toggle:after {
+    /* symbol for "collapsed" panels */
+    content: "\f067";
+}
+
+.panel-body p.panel-desc-bold {
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 14px;
+    color: #000;
+}
+
+.panel-body ul.tramiteInfo-list li.tramiteInfo-item p.panel-desc-bold {
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 0;
+    color: #000;
+}
+
+.panel-body p.panel-desc-regular {
+    font-family: "Metropolis";
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+}
+
+/*disponibilidad*/
+#disponibilidad-titulo {
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
+
+#fecha-select .fecha-cta img.img-clasificacion {
+    margin-top: 3%;
+}
+
+#fecha-select {
+    justify-content: center;
+    text-align: center;
+}
+
+    #fecha-select p.fecha-seleccionada {
+        font-family: "Metropolis";
+        font-weight: 700;
+        font-size: 18px;
+        color: #042940;
+        margin-bottom: 0;
+    }
+
+    #fecha-select p.selecciona-fecha {
+        font-family: "Metropolis";
+        font-weight: 700;
+        font-size: 26px;
+        color: #042940;
+    }
+
+    #fecha-select .fecha-cta select.form-control.form-input-registro {
+        width: 200px;
+        display: block;
+        margin: 0 auto;
+    }
+
+form a.btn-form.btn-form-continuar {
+    width: 162px;
+    font-size: 15px;
+    height: 33px;
+    padding: 5px 12px;
+    color: #fff;
+    text-decoration: none;
+}
+
+a.btn-form.btn-form-continuar:hover {
+    color: #fff;
+    background: #005e81;
+}
+
+/*modales*/
+
+/*cancelar cita*/
+#modal-cancelarCita .modal-header,
+#modal-cancelarConfirmar .modal-header,
+#modal-cancelarExito .modal-header,
+#modal-continuarDisponibilidad .modal-header,
+#modal-citaRegistroExito .modal-header {
+    padding: 5% 6% 6%;
+    border-bottom: none;
+}
+
+    #modal-cancelarCita .modal-header p.titulo-registro,
+    #modal-cancelarConfirmar .modal-header p.titulo-registro,
+    #modal-cancelarExito .modal-header p.titulo-registro,
+    #modal-continuarDisponibilidad .modal-header p.titulo-registro {
+        margin-top: 5%;
+    }
+
+#modal-cancelarCita .modal-body,
+#modal-cancelarConfirmar .modal-body,
+#modal-cancelarExito .modal-body,
+#modal-continuarDisponibilidad .modal-body {
+    padding: 0px 48px;
+}
+
+#modal-cancelarCita .modal-footer,
+#modal-cancelarConfirmar .modal-footer,
+#modal-cancelarExito .modal-footer,
+#modal-continuarDisponibilidad .modal-footer,
+#modal-citaRegistroExito .modal-footer {
+    border-top: none;
+    justify-content: center;
+    align-content: center;
+    text-align: center !important;
+    padding: 22px 15px;
+}
+
+#modal-cancelarCita .modal-dialog,
+#modal-cancelarConfirmar .modal-dialog,
+#modal-cancelarExito .modal-dialog,
+#modal-continuarDisponibilidad .modal-dialog {
+    text-align: center !important;
+}
+
+a.closeModal-link {
+    font-family: "Poppins";
+    font-size: 16px;
+    font-weight: 300;
+    color: #042940;
+    text-align: center !important;
+}
+
+.modal-body .opciones-cancelarCita {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+
+a.cancelarCita-link {
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+    padding: 16px;
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 16px;
+    color: #000;
+    text-transform: uppercase;
+}
+
+    a.cancelarCita-link:hover {
+        background-color: #c4c4c4;
+        border-radius: 30px;
+        text-decoration: none;
+        color: #000;
+    }
+
+/*cancelar confirmar*/
+a.cancelarConfirmar-link {
+    margin: 0 16px;
+    padding: 3% 7%;
+    background-color: #042940;
+    color: #fff;
+    border-radius: 30px;
+    font-family: "Metropolis";
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+    a.cancelarConfirmar-link:hover {
+        background-color: #0093c9;
+        color: #fff;
+    }
+
+p.desc-cancelarConfirmar {
+    margin-top: 10%;
+    padding: 0 8%;
+    font-family: "Metropolis";
+    font-weight: 400;
+    font-size: 15px;
+    color: #000;
+}
+
+.modal-footer a.closeModal-link {
+    cursor: pointer;
+}
+
+/*cancelar msj exito*/
+#modal-cancelarExito .msj-cancelarExito {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+}
+
+    #modal-cancelarExito .msj-cancelarExito img.exito-icon {
+        margin: 0 5%;
+    }
+
+    #modal-cancelarExito .msj-cancelarExito p.titulo-registro {
+        text-align: left !important;
+    }
+
+/*modal citaRegistroExito*/
+#modal-continuarDisponibilidad .modal-footer a.btn-form.btn-form-continuar {
+    width: 162px;
+    font-size: 15px;
+    height: 33px;
+    padding: 5px 12px;
+}
+
+#modal-citaRegistroExito .msj-cancelarExito {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+}
+
+    #modal-citaRegistroExito .msj-cancelarExito img.exito-icon {
+        margin: 0 5%;
+    }
+
+    #modal-citaRegistroExito .msj-cancelarExito p.titulo-registro {
+        text-align: left !important;
+    }
+
+#modal-citaRegistroExito .modal-body .links-citaRegistroExito {
+    display: block;
+    text-align: center;
+    font-family: "Metropolis";
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+    #modal-citaRegistroExito
+    .modal-body
+    .links-citaRegistroExito
+    a.link-requisitos {
+        font-size: 18px;
+    }
+
+    #modal-citaRegistroExito
+    .modal-body
+    .links-citaRegistroExito
+    button.btn-form.btn-form-descarga {
+        width: 250px;
+        display: block;
+        margin: 3% auto;
+    }
+
+    #modal-citaRegistroExito
+    .modal-body
+    .links-citaRegistroExito
+    p.desc-cancelarConfirmar {
+        margin-top: 4%;
+    }
+
+/*media queries*/
+@media (max-width: 575.98px) {
+    h1.titulo-seccion {
+        font-size: 38px;
+    }
+
+    .solido-color,
+    .linea-color {
+        width: 280px;
+        height: 75px;
+    }
+
+    p.tramite-mes-desc1,
+    p.tramite-mes-desc2 {
+        font-size: 12px;
+    }
+
+    #registro-citas-web {
+        padding: 18px;
+    }
+
+        #registro-citas-web
+        form
+        .buttons-registro.pull-right
+        a.btn-form.btn-form-siguiente {
+            width: 160px;
+        }
+
+        #registro-citas-web
+        form
+        .buttons-registro.pull-right
+        a.login-link.login-click-cancelar {
+            padding: 10px 12px;
+        }
+
+    #form-nuevaCita a.btn-form.btn-form-siguiente {
+        width: 160px;
+    }
+
+    #form-nuevaCita a.login-link.login-click-cancelar {
+        padding: 10px 12px;
+    }
+
+    #modal-cancelarCita .modal-dialog,
+    #modal-cancelarConfirmar .modal-dialog,
+    #modal-cancelarExito .modal-dialog,
+    #modal-continuarDisponibilidad .modal-dialog,
+    #modal-citaRegistroExito .modal-dialog {
+        width: calc(100%-10px);
+    }
+
+    #modal-cancelarCita .modal-header p.titulo-registro,
+    #modal-cancelarConfirmar .modal-header p.titulo-registro,
+    #modal-cancelarExito .modal-header p.titulo-registro,
+    #modal-cancelarExito .msj-cancelarExito p.titulo-registro,
+    #modal-continuarDisponibilidad .modal-header p.titulo-registro,
+    #modal-citaRegistroExito .modal-body p.titulo-registro {
+        font-size: 27px;
+    }
+
+    #modal-cancelarExito .msj-cancelarExito img.exito-icon,
+    #modal-citaRegistroExito .msj-cancelarExito img.exito-icon {
+        margin: 0 4%;
+        width: 40px;
+    }
+
+    a.cancelarConfirmar-link {
+        margin: 0 8px;
+        padding: 7% 12%;
+    }
+
+    #modal-cancelarCita .modal-footer,
+    #modal-cancelarConfirmar .modal-footer,
+    #modal-cancelarExito .modal-footer {
+        padding: 17px 12px;
+    }
+
+    #form-nuevaCita .buttons-registro button.btn-form.btn-form-siguiente {
+        width: 138px;
+    }
+
+    .radioCita {
+        border-radius: 50%;
+        width: 6% !important;
+    }
+
+}
+
+@media (max-width: 991.98px) {
+    .img-lft {
+        display: none;
+        visibility: hidden;
+    }
+
+    #tramitesMasBuscados {
+        margin-top: 15%;
+        margin-bottom: 4%;
+    }
+
+    #form-nuevaCita .info-nuevaCita {
+        margin-top: 135px;
+    }
+
+    .bottom-placement {
+        margin-top: 45px;
+    }
+
+    #registro-citas-web
+    form
+    .form-group.form-group-registro
+    label.form-elements-registro {
+        margin-top: 25px;
+    }
+
+    #disponibilidad-calendario .calendario-wrapper {
+        margin-bottom: 5%;
+    }
+
+    #tramites-mes {
+        margin-top: 15%;
+        margin-bottom: 4%;
+    }
+
+    .radioCita {
+        border-radius: 50%;
+        width: 6% !important;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .solido-color,
+    .linea-color {
+        width: 180px;
+    }
+}
+
+@media (min-width: 992px) {
+    ul.navbar-right {
+        margin-right: 0;
+    }
+}
+
+.mainWrapper {
+    width: 100%;
+    /*height: 100vh;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*Para la validacion de la curp*/
+.curp {
+    color: #fb3535 !important;
+    transition: background-color linear 1s !important;
+}
+
+.format {
+    text-decoration: none !important;
+}
+
+.hidden {
+    display: none;
+}
+
+.curpOk {
+    color: #06b906 !important;
+}
+
+.fixed-top {
+    position: inherit !important;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+}
+
+.space {
+    margin-right: 5px !important;
+}
+
+.modal-header {
+    padding: 1% 1% 1% 1% !important;
+}
+
+.titulo, .subtitulo-sm {
+    margin-bottom: 0 !important;
+}
+
+.modal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 !important;
+    border-top: none !important;
+    border-bottom-right-radius: calc(0.3rem - 1px);
+    border-bottom-left-radius: calc(0.3rem - 1px);
+}
+
+.modalPanelCaptura {
+    margin: 10px;
+    background-color: #FFF;
+    border: 0.5px groove Gray;
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -opera-border-radius: 10px;
+    -khtml-border-radius: 10px;
+    border-radius: 10px;
+    /*padding: 20px;*/
+}
+/*.mb-5 {
+    margin-bottom: 6rem !important;
+}*/
+
+
+.radioCita {
+    border-radius: 50%;
+    width: 10%;
+}
+
+.fontCita {
+    color: black;
+}
+
+.tableCitas {
+    border-collapse: separate !important;
+    border-spacing: 15px !important;
+    width: 100%;
+}
+
+.encuesta {
+    width: 100% !important;
+    height: 125% !important;
+}
+
+/*Para quitar los margenes*/
+.mini-1 {
+    width: 100%;
+    padding: 0px !important;
+    background: #fff;
+}
+
+.mt-3 {
+    margin-top: 1% !important;
+}
+
+.logo2 {
+    border-width: 0px;
+    background-size: cover;
+    object-fit: cover;
+    border: none;
+    content: url("http://eservicios2.aguascalientes.gob.mx/imgylogo/LogoRep_100.png");
+    width: 100%;
+}
+

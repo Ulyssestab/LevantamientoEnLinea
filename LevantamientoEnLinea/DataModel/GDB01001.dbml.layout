@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 12.875" name="GDB01001">
+  <DataContextMoniker Name="/GDB01001DataContext" />
+  <nestedChildShapes>
+    <classShape Id="0ef87798-6e0a-484d-bc50-49ac8f4cfec1" absoluteBounds="0.5, 0.5, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/GDB01001DataContext/SIS_PC_CLAVE_CATASTRAL" />
+      <nestedChildShapes>
+        <elementListCompartment Id="823f6b6c-3154-4291-bf92-77ed21c8876c" absoluteBounds="0.51499999999999968, 0.96, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4f3a9e0d-77d0-4854-a0f1-f631fb42e461" absoluteBounds="2.75, 0.5, 2, 12.155174153645833">
+      <DataClassMoniker Name="/GDB01001DataContext/SIS_PC_UBICACION" />
+      <nestedChildShapes>
+        <elementListCompartment Id="79efbe3a-72f1-4178-b42b-9d3e86e9e582" absoluteBounds="2.7649999999999997, 0.96, 1.9700000000000002, 11.595174153645832" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fcde886e-2069-481f-8ec6-611aa544b83d" absoluteBounds="5, 0.5, 2, 8.5014469401041666">
+      <DataClassMoniker Name="/GDB01001DataContext/SIS_PC_SUPERFICIES2" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aca1c443-fffe-4243-ac3c-5b4ad5041f3e" absoluteBounds="5.015, 0.96, 1.9700000000000002, 7.941446940104167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fb223458-f2d8-4caf-a1f7-527586d649ea" absoluteBounds="7.375, 0.5, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/GDB01001DataContext/SIS_PC_CENTROIDES" />
+      <nestedChildShapes>
+        <elementListCompartment Id="37d252ce-53f3-425e-87de-b06839ac6cdb" absoluteBounds="7.3900000000000006, 0.96, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="06a4189b-c3ca-4242-a646-2483ef4bfe6e" absoluteBounds="7.375, 4.875, 2, 7.3476383463541657">
+      <DataClassMoniker Name="/GDB01001DataContext/SIS_PC_PROPIETARIOS" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2e245baa-c613-46b0-a1d0-26fd7235c795" absoluteBounds="7.3900000000000006, 5.335, 1.9700000000000002, 6.7876383463541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

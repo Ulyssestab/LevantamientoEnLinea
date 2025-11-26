@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="5e57fd67-f736-4ed7-95b8-dfa76d810290" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ServicePaseCajaJson.wsdl" MetadataType="Wsdl" ID="cc1ee6fc-053d-433e-816b-d0fe0717f201" SourceId="1" SourceUrl="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx?wsdl" />
+    <MetadataFile FileName="ServicePaseCajaJson.disco" MetadataType="Disco" ID="0fc429df-c876-49ff-b3b5-cfec4b3d79d7" SourceId="1" SourceUrl="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

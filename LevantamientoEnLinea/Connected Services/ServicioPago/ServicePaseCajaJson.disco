@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<discovery xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.xmlsoap.org/disco/">
+  <contractRef ref="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx?wsdl" docRef="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" xmlns="http://schemas.xmlsoap.org/disco/scl/" />
+  <soap address="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" xmlns:q1="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/" binding="q1:ServicePaseCajaSoap" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+  <soap address="https://epagos.aguascalientes.gob.mx/SEFI/ServiciosSIIF/ServicePaseCajaJson.asmx" xmlns:q2="https://eservicios2.aguascalientes.gob.mx/SEFI/WsCobroRefrendo/" binding="q2:ServicePaseCajaSoap12" xmlns="http://schemas.xmlsoap.org/disco/soap/" />
+</discovery>
